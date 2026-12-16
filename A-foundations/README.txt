@@ -28,6 +28,8 @@ Identity 🟨
 Membership 🟨
 Ternary 🟨
 Bitwise 🟨
+🟥 Conditions
+🟥 Loops
 ---
 
 🟩 Interpretation
@@ -160,5 +162,8 @@ Bitwise 🟨
 <<	Zero-fill Left Shift ->
 >>	Signed Right Shift   ->
 
+🟥 Conditions
 ---
 
+🟥 Loops
+---

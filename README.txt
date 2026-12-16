@@ -7,6 +7,8 @@ Contents
 Numeric Types 🟨
 Text Type 🟨
 Boolean Type 🟨
+🟥 Data Types (Advanced)
+
 🟥 Type Casting
 Implicit (default) 🟨
 Explicit 🟨
@@ -36,21 +38,28 @@ python <main.py>
 
 🟥 Constants
 ---
+from typing import Final
+
+PHI: Final = 3.14
+print("PHI: %f" % (PHI))
 
 
 🟥 Data Types (Basic)
 ---
 Numeric Types 🟨
-jumlah = -150 # int 
-pi = 3.14159 # float -> 
-ilmiah = 2.5e3  # 2500.0 -> 
+total = -150 # int -> 
+phi = 3.14159 # float -> 
+scientific = 2.5e3 # complex -> 2500.0 
 
-Text Type 🟨
+String Type 🟨
 text = "Learn Python"
 
 Boolean Type 🟨
-lorem_ipsum;
+bool_1 = True
+bool_2 = False
 
+🟥 Data Types (Advanced)
+---
 Sequence Types 🟨
 daftar = ["apel", 10, True] # 
 koordinat = (-6.2088, 106.8456) # 
@@ -87,22 +96,22 @@ print(f"{<name>:.<10} | {<name>:.<10}") # Text alignment (table format)
 🟥 Operators (Basic)
 ---
 Arithmetic 🟨
-+  -> addition
--  -> subtraction
-*  -> multiplication
-/  -> division
-// -> floor division
-%  -> modulus
-** -> exponentiation
-@  -> matrix multiplication
++  -> addition              -> 
+-  -> subtraction           ->
+*  -> multiplication        ->
+/  -> division              ->
+// -> floor division        ->
+%  -> modulus               ->
+** -> exponentiation        ->
+@  -> matrix multiplication ->
 
 Comparison 🟨
-== -> a == b
-!= -> a != b
->  -> a > b
-<  -> a < b
->= -> a >= b
-<= -> b <= a
+== -> a == b ->
+!= -> a != b ->
+>  -> a > b  ->
+<  -> a < b  ->
+>= -> a >= b -> 
+<= -> b <= a ->
 
 Logical 🟨
 and ->
@@ -112,30 +121,30 @@ not ->
 🟥 Operators (Advanced)
 ---
 Assignment 🟨
-=    -> x = 5
-+=   -> x += 3
--=   -> x -= 3
-*=   -> x *= 3
-/=   -> 
-//=  ->
-%=   ->
-**=  ->
-&=   ->
+=   -> x = 5
++=  -> x += 3
+-=  -> x -= 3
+*=  -> x *= 3
+/=  -> 
+//= ->
+%=  ->
+**= ->
+&=  ->
 
 Identity 🟨
-is
-is not
+is     ->
+is not ->
 
 Membership 🟨
-in
-not in 
+in     ->
+not in ->
 
 Ternary 🟨
 
 Bitwise 🟨
-&	Bitwise AND
-|	Bitwise OR
-^	Bitwise XOR
-~	Bitwise NOT
-<<	Zero-fill Left Shift
->>	Signed Right Shift
+&	Bitwise AND          ->
+|	Bitwise OR           ->
+^	Bitwise XOR          ->
+~	Bitwise NOT          ->
+<<	Zero-fill Left Shift ->
+>>	Signed Right Shift   ->

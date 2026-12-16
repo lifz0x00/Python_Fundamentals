@@ -3,10 +3,25 @@ Contents
 🟩 Interpretation
 🟥 Variables
 🟥 Constants
-🟥 Data Types
+🟥 Data Types (Basic)
+Numeric Types 🟨
+Text Type 🟨
+Boolean Type 🟨
 🟥 Type Casting
+Implicit (default) 🟨
+Explicit 🟨
 🟥 print Formatting (f-String)
-🟥 Operators
+
+🟥 Operators (Basic)
+Arithmetic 🟨
+Comparison 🟨
+Logical 🟨
+🟥 Operators (Advanced)
+Assignment 🟨
+Identity 🟨
+Membership 🟨
+Bitwise 🟨
+Ternary 🟨
 ---
 
 🟩 Interpretation
@@ -23,15 +38,19 @@ python <main.py>
 🟥 Constants
 ---
 
-🟥 Data Types
----
-Text Type 🟨
-text = "Belajar Python"
 
+🟥 Data Types (Basic)
+---
 Numeric Types 🟨
 jumlah = -150 # int 
 pi = 3.14159 # float -> 
 ilmiah = 2.5e3  # 2500.0 -> 
+
+Text Type 🟨
+text = "Learn Python"
+
+Boolean Type 🟨
+lorem_ipsum;
 
 Sequence Types 🟨
 daftar = ["apel", 10, True] # 
@@ -39,21 +58,23 @@ koordinat = (-6.2088, 106.8456) #
 urutan = range(1, 6)  # Menghasilkan 1, 2, 3, 4, 5 # 
 
 Mapping Type 🟨
-
+lorem_ipsum;
 
 Set Types 🟨
-
-Boolean Type 🟨
+lorem_ipsum;
 
 Binary Types 🟨
+lorem_ipsum;
 
 None Type 🟨
+lorem_ipsum;
 
 🟥 Type Casting
 ---
-Implicit (by-default)
+Implicit (default) 🟨
 result = 10 + 2.5 # int + float -> automatically becomes a float (12.5)
 
+Explicit 🟨
 
 🟥 print Formatting (f-String)
 ---
@@ -64,7 +85,7 @@ print(f"{<name>:,}") # Thousands separator using comma or underscore
 print(f"{<name>:.0%}") # percentage
 print(f"{<name>:.<10} | {<name>:.<10}") # Text alignment (table format)
 
-🟥 Operators
+🟥 Operators (Basic)
 ---
 Arithmetic 🟨
 +  -> addition
@@ -76,6 +97,21 @@ Arithmetic 🟨
 ** -> exponentiation
 @  -> matrix multiplication
 
+Comparison 🟨
+== -> a == b
+!= -> a != b
+>  -> a > b
+<  -> a < b
+>= -> a >= b
+<= -> b <= a
+
+Logical 🟨
+and ->
+or  ->
+not ->
+
+🟥 Operators (Advanced)
+---
 Assignment 🟨
 =    -> x = 5
 +=   -> x += 3
@@ -86,20 +122,6 @@ Assignment 🟨
 %=   ->
 **=  ->
 &=   ->
-
-
-Comparison 🟨
-== -> a == b
-!= -> a != b
->  -> a > b
-<  -> a < b
->= -> a >= b
-<= -> b <= a
-
-Logical 🟨
-and
-or
-not
 
 Identity 🟨
 is
@@ -117,11 +139,6 @@ Bitwise 🟨
 <<	Zero-fill Left Shift
 >>	Signed Right Shift
 
-
 Ternary 🟨
-
-🟨
-🟨
-🟨
 
 

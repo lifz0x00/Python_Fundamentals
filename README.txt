@@ -11,7 +11,6 @@ Boolean Type 🟨
 Implicit (default) 🟨
 Explicit 🟨
 🟥 print Formatting (f-String)
-
 🟥 Operators (Basic)
 Arithmetic 🟨
 Comparison 🟨
@@ -20,8 +19,8 @@ Logical 🟨
 Assignment 🟨
 Identity 🟨
 Membership 🟨
-Bitwise 🟨
 Ternary 🟨
+Bitwise 🟨
 ---
 
 🟩 Interpretation
@@ -131,6 +130,8 @@ Membership 🟨
 in
 not in 
 
+Ternary 🟨
+
 Bitwise 🟨
 &	Bitwise AND
 |	Bitwise OR
@@ -138,7 +139,3 @@ Bitwise 🟨
 ~	Bitwise NOT
 <<	Zero-fill Left Shift
 >>	Signed Right Shift
-
-Ternary 🟨
-
-

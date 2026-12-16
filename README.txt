@@ -3,16 +3,21 @@ Contents
 🟩 Interpretation
 🟥 Variables
 🟥 Constants
+🟥 Input-Output
+🟥 print Formatting (f-String)
 🟥 Data Types (Basic)
 Numeric Types 🟨
 Text Type 🟨
 Boolean Type 🟨
-🟥 Data Types (Advanced)
-
 🟥 Type Casting
 Implicit (default) 🟨
 Explicit 🟨
-🟥 print Formatting (f-String)
+🟥 Data Types (Advanced)
+Sequence Types 🟨
+Mapping Type 🟨
+Set Types 🟨
+Binary Types 🟨
+None Type 🟨
 🟥 Operators (Basic)
 Arithmetic 🟨
 Comparison 🟨
@@ -43,12 +48,27 @@ from typing import Final
 PHI: Final = 3.14
 print("PHI: %f" % (PHI))
 
+🟥 Input-Output
+---
+<name> = input("...") # only string
+<name> = input() # only string
+<name> = int(input("..."))
+<name> = float(input("..."))
+
+🟥 print Formatting (f-String)
+---
+print(f"{<name>}") # basic format
+print(f"{<name>+x}") # arithemtic operations
+print(f"{<name>:.2f}") # decimal places
+print(f"{<name>:,}") # Thousands separator using comma or underscore
+print(f"{<name>:.0%}") # percentage
+print(f"{<name>:.<10} | {<name>:.<10}") # Text alignment (table format)
 
 🟥 Data Types (Basic)
 ---
 Numeric Types 🟨
-total = -150 # int -> 
-phi = 3.14159 # float -> 
+total = -150       # int -> 
+phi = 3.14159      # float -> 
 scientific = 2.5e3 # complex -> 2500.0 
 
 String Type 🟨
@@ -58,12 +78,19 @@ Boolean Type 🟨
 bool_1 = True
 bool_2 = False
 
+🟥 Type Casting
+---
+Implicit (default) 🟨
+result = 10 + 2.5 # int + float -> automatically becomes a float (12.5)
+
+Explicit 🟨
+
 🟥 Data Types (Advanced)
 ---
 Sequence Types 🟨
-daftar = ["apel", 10, True] # 
+daftar = ["apel", 10, True]     # 
 koordinat = (-6.2088, 106.8456) # 
-urutan = range(1, 6)  # Menghasilkan 1, 2, 3, 4, 5 # 
+urutan = range(1, 6)            # Menghasilkan 1, 2, 3, 4, 5 # 
 
 Mapping Type 🟨
 lorem_ipsum;
@@ -77,22 +104,6 @@ lorem_ipsum;
 None Type 🟨
 lorem_ipsum;
 
-🟥 Type Casting
----
-Implicit (default) 🟨
-result = 10 + 2.5 # int + float -> automatically becomes a float (12.5)
-
-Explicit 🟨
-
-🟥 print Formatting (f-String)
----
-print(f"{<name>}") # basic format
-print(f"{<name>+x}") # arithemtic operations
-print(f"{<name>:.2f}") # decimal places
-print(f"{<name>:,}") # Thousands separator using comma or underscore
-print(f"{<name>:.0%}") # percentage
-print(f"{<name>:.<10} | {<name>:.<10}") # Text alignment (table format)
-
 🟥 Operators (Basic)
 ---
 Arithmetic 🟨
@@ -101,7 +112,7 @@ Arithmetic 🟨
 *  -> multiplication        ->
 /  -> division              ->
 // -> floor division        ->
-%  -> modulus               ->
+%  -> modulo                ->
 ** -> exponentiation        ->
 @  -> matrix multiplication ->
 

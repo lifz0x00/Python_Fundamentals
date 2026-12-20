@@ -1,3 +1,5 @@
+Last: /Users/lifz0x00/Code/Python_Fundamentals/A-foundations/06-loops/01a_for_range.py
+
 Contents
 ---
 🟩 Interpretation
